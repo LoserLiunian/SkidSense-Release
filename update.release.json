@@ -1,36 +1,36 @@
 {
-  "version": "1.3.4",
-  "published": "2026-11-24T23:48:38Z",
-  "notes": "## 官方账号\n\n- **模型列表跟着账号走**：给 Claude Code 或 Codex 选了官方账号后，模型菜单列出的是这个账号自己能用的模型，由 CLI 直接告诉我们，不调用模型、不计费。比如 Claude 账号的 Fable 会是这个账号实际在用的版本（可能是 1M 上下文的），每个模型能用的思考强度也照账号的来。切换账号或打开「共享你的配置与记录」后会重新读取。\n- **`/` 菜单也是这个账号的**：选了官方账号后，`/` 菜单里的命令和技能来自这个账号的目录。以前会用你自己的配置启动 Claude Code 来读菜单，这会顺带用你本人的登录访问 Anthropic；现在不会了。\n- **和直接用 CLI 时一样**：用官方账号跑的回合和终端，不再让 CLI 关掉它自己的使用统计，它发给厂商的请求和你在终端里直接运行时一致。跟随 CLI 配置和自定义端点的线路保持不变。\n",
-  "releasePage": "https://github.com/LoserLiunian/SkidSense-Release/releases/tag/v1.3.4",
+  "version": "1.3.5",
+  "published": "2026-12-01T15:39:55Z",
+  "notes": "## 服务器\n\n- **登录页的服务器换成两个**：SkidSense（ai.skidsense.com）和新加的 **SkidSense-CDN加速**（ai-cdn.skidsense.com）。原来的「大陆优化1」（ai-t1）和「大陆极致优化」（ai-ori）不再提供。\n- 之前登录在 ai-t1 或 ai-ori 的，更新后会退出登录，请重新选一个服务器登录。\n- 在 ai-t1 或 ai-ori 上分配过的云端模型会改走 ai-cdn，登录 SkidSense-CDN加速后可以继续用。\n\n## 内嵌浏览器\n\n- **支持标签页**：网页窗格里可以开多个标签页。点工具栏的「＋」或按 ⌘T（Windows / Linux 上是 Ctrl+T）新建，⌘W 关闭，Ctrl+Tab / Ctrl+Shift+Tab 切换。\n- 网页里用 `window.open` 打开的新页面，会在它旁边开一个标签页。\n- 智能体打开的页面放进后台标签页，不会挡住你正在看的页面。它操作时，标签页上会有它的颜色。\n- 标签页的右键菜单可以关闭其他、关闭右侧、复制网址，或者在新窗格中打开。\n- 重开应用后，每个标签页回到原来的网址。\n",
+  "releasePage": "https://github.com/LoserLiunian/SkidSense-Release/releases/tag/v1.3.5",
   "downloads": [
     {
       "platform": "mac-arm64",
       "label": "macOS（Apple 芯片）",
       "os": "mac",
       "arch": "arm64",
-      "url": "https://github.com/LoserLiunian/SkidSense-Release/releases/download/v1.3.4/SkidSense-1.3.4-mac-arm64.dmg"
+      "url": "https://github.com/LoserLiunian/SkidSense-Release/releases/download/v1.3.5/SkidSense-1.3.5-mac-arm64.dmg"
     },
     {
       "platform": "mac-x64",
       "label": "macOS（Intel）",
       "os": "mac",
       "arch": "x64",
-      "url": "https://github.com/LoserLiunian/SkidSense-Release/releases/download/v1.3.4/SkidSense-1.3.4-mac-x64.dmg"
+      "url": "https://github.com/LoserLiunian/SkidSense-Release/releases/download/v1.3.5/SkidSense-1.3.5-mac-x64.dmg"
     },
     {
       "platform": "win-x64",
       "label": "Windows（x64）",
       "os": "windows",
       "arch": "x64",
-      "url": "https://github.com/LoserLiunian/SkidSense-Release/releases/download/v1.3.4/SkidSense-1.3.4-win-x64.exe"
+      "url": "https://github.com/LoserLiunian/SkidSense-Release/releases/download/v1.3.5/SkidSense-1.3.5-win-x64.exe"
     },
     {
       "platform": "linux-x64",
       "label": "Linux（AppImage）",
       "os": "linux",
       "arch": "x64",
-      "url": "https://github.com/LoserLiunian/SkidSense-Release/releases/download/v1.3.4/SkidSense-1.3.4-linux-x86_64.AppImage"
+      "url": "https://github.com/LoserLiunian/SkidSense-Release/releases/download/v1.3.5/SkidSense-1.3.5-linux-x86_64.AppImage"
     }
   ]
 }
